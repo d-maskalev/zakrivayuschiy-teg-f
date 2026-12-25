@@ -345,32 +345,26 @@
         onclick="window['dialog-save'].showModal()"
         aria-controls="dialog-save"
       >
-        <svg class="button__icon" width="28" height="28" viewBox="0 0 21 21">
-          <use href="#floppy" />
-        </svg>
+<svg class="button__icon" aria-hidden="true">
+  <use href="./svg/floppy_disk.svg#floppy"></use>
+</svg>
         <span class="button__text">Сохранить на память</span>
       </button>
     </main>
     <script src="./scripts/like.js"></script>
+    
+    <dialog id="dialog-save" class="dialog">
+      <div class="dialog__content">
+<svg class="dialog__icon" aria-hidden="true">
+  <use href="./svg/floppy_disk.svg#floppy"></use>
+</svg>
+        <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="button dialog__button">
+          <span class="button__text">ok</span>
+        </button>
+      </form>
+    </dialog>
   </body>
-
-  <dialog id="dialog-save" class="dialog">
-    <div class="dialog__content">
-      <svg class="dialog__icon" width="39" height="39" viewBox="0 0 28 28">
-        <use href="#floppy" />
-      </svg>
-      <p class="dialog__text">Вставьте дискету, чтобы продолжить</p>
-    </div>
-    <form method="dialog">
-      <button type="submit" class="button dialog__button">
-        <span class="button__text">ОК</span>
-      </button>
-    </form>
-  </dialog>
-
-  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
-    <symbol id="floppy" viewBox="0 0 39 39">
-      <path fill="currentColor" d="M39,6L39,39L0,39L0,0L33,-0L33,3L30,3L30,15L6,15L6,3L3,3L3,36L6,36L6,21L33,21L33,36L36,36L36,6L39,6ZM33,3L36,3L36,6L33,6L33,3ZM9,36L30,36L30,24L9,24L9,36ZM24,12L27,12L27,3L24,3L24,12ZM9,12L21,12L21,3L9,3L9,12Z"/>
-    </symbol>
-  </svg>
 </html>

@@ -56,13 +56,20 @@ html:has(dialog[open]) {
 }
 
 .card__icon-button {
+  display: grid;
+  place-items: center;
   border: 2px solid transparent;
   background-color: var(--bg-color);
-  width: 38px;
-  height: 38px;
+  inline-size: 39px;
+  block-size: 38px;
   padding: 0;
   cursor: pointer;
   transition: border-color 0.3s ease;
+}
+
+.like-icon {
+    display: block;
+    transform: translateX(-2px);
 }
 
 .card__icon-button:focus-visible {
@@ -304,6 +311,7 @@ html:has(dialog[open]) {
 .dialog__icon {
   inline-size: 39px;
   block-size: 39px;
+  flex-shrink: 0;
 }
 
 .dialog__text {
@@ -322,22 +330,32 @@ html:has(dialog[open]) {
   padding-block: 10px;
 }
 
+.dialog__button .button__text {
+  text-transform: uppercase;
+}
+
+.dialog__icon,
+.button__icon {
+  display: block;
+}
+
 .save-button {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding-block: 16px;
-  padding-inline: 20px;
+  padding-block: 15px;
+  padding-inline: 18px;
   font-family: var(--accent-font);
 }
 
 .button .button__icon {
   position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  inline-size: 21px;
+  block-size: 21px;
   color: var(--bg-color);
-  flex-shrink: 0; /* запрещает иконке сжиматься */
-  width: clamp(1.3125rem, 2.2548rem - 2.1538vw, 1.75rem);
-  height: clamp(1.3125rem, 2.2548rem - 2.1538vw, 1.75rem);
   mix-blend-mode: difference;
 }
 
@@ -368,5 +386,10 @@ html:has(dialog[open]) {
   .save-button {
     flex-direction: column;
     inline-size: 306px;
+  }
+
+  .button .button__icon {
+    inline-size: 28px;
+    block-size: 28px;
   }
 }
