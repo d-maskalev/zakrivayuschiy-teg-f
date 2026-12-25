@@ -331,6 +331,12 @@ html:has(dialog[open]) {
   gap: 8px;
 }
 
+.button .button__icon {
+  position: relative;
+  color: var(--bg-color);
+  mix-blend-mode: difference;
+}
+
 .button {
   font: 14px/0.9 var(--accent-font);
 }
