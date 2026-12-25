@@ -164,7 +164,7 @@ html:has(dialog[open]) {
   text-transform: uppercase;
   background-color: var(--bg-color);
   border: 2px solid var(--accent-color);
-  height: clamp(20.4375rem, 17.4808rem + 12.6154vw, 23rem);
+  padding-block: clamp(7.5rem, 7.1479rem + 1.5023vw, 8rem);
 }
 
 .header__logo {
@@ -369,16 +369,19 @@ html:has(dialog[open]) {
 }
 
 .card__controls {
-    display: flex;
-    align-self: end;
-    align-items: center;
-    column-gap: 8px;
-    block-size: 38px;
+  display: flex;
+  align-self: end;
+  align-items: stretch;
+  column-gap: 8px;
 }
 
 .card__like-button {
-  inline-size: 130px;
-  block-size: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-inline-size: 130px;
+  padding-block: 10px;
+  padding-inline: 17px;
   background-color: var(--bg-color);
 }
 
